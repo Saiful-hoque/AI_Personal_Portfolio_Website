@@ -26,8 +26,6 @@ ai_personal_portfolio/
 └── README.md
 ```
 
-## ▶ How to Run Locally
-1. Extract the ZIP folder.
-2. Put your actual CV PDF inside `assets/` and name it `Saiful_Hoque_CV.pdf`.
-3. Open the `ai_personal_portfolio` folder in **VS Code**.
-4. Double-click `index.html` to open it in any browser, **OR** right-click `index.html` and choose **Open with Live Server**.
+##  How to Run Locally
+1. Double-click `index.html` to open it in any browser, **OR** right-click `index.html` and choose **Open with Live Server**.
+2. live link - https://saiful-hoque.github.io/AI_Personal_Portfolio_Website/
