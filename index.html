@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md Saiful Hoque — Full-Stack Developer & SQA Engineer</title>
+  <meta name="description" content="Personal portfolio of Md Saiful Hoque — Full-Stack Web & Mobile App Developer and Software Quality Assurance (SQA) Engineer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Md Saiful <span>Hoque</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Education & Exp</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark/Light Mode" title="Toggle Theme">
+          <span class="theme-icon" id="themeIcon">☀️</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open Navigation Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- F02: Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <span class="badge">👋 Available for Full-Stack & SQA Roles</span>
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Md Saiful Hoque</span>
+        </h1>
+        <h2 class="hero-subtitle">Full-Stack Developer &amp; SQA Engineer</h2>
+
+        <div class="bio-box">
+          <p class="hero-bio" id="heroBio">
+            Computer Science &amp; Engineering student at International Islamic University Chittagong (IIUC), specializing in scalable Flutter &amp; Django applications and rigorous Software Quality Assurance.
+          </p>
+          <button class="ai-bio-btn" id="aiBioBtn" type="button">
+            ✨ Regenerate AI Bio
+          </button>
+        </div>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Hire Me</a>
+          <a href="assets/Saiful_Hoque_CV.pdf" download="Saiful_Hoque_CV.pdf" class="btn btn-ghost" id="downloadCvBtn">⬇ Download CV</a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+          <span>•</span>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+          <span>•</span>
+          <a href="mailto:hoqusaiful705@gmail.com">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap reveal">
+        <div class="avatar-ring">
+          <img src="assets/images/profile-avatar.svg" alt="Md Saiful Hoque Profile Picture" class="profile-img" />
+        </div>
+        <div class="floating-card card-top">
+          <span class="dot green"></span> Flutter &amp; Django
+        </div>
+        <div class="floating-card card-bottom">
+          <span class="dot blue"></span> Manual &amp; QA Testing
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- F03: About Me Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Turning Ideas Into Reliable Software</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <h3>Who I Am</h3>
+          <p>
+            I am a Computer Science and Engineering undergraduate based in Chattogram, Bangladesh, passionate about building clean, user-friendly web and mobile applications while ensuring software reliability through structured quality assurance.
+          </p>
+          <p>
+            I enjoy combining full-stack engineering with real-world research—including Bangla NLP/AI classification—and shipping practical solutions for communities and teams.
+          </p>
+        </div>
+
+        <div class="about-highlights reveal">
+          <div class="highlight-item">
+            <h4>🎓 Education</h4>
+            <p>B.Sc. in Computer Science &amp; Engineering (CSE), International Islamic University Chittagong (IIUC)</p>
+          </div>
+          <div class="highlight-item">
+            <h4>🎯 Interests</h4>
+            <p>Full-Stack Web &amp; Mobile Apps, API Design, Exploratory &amp; Black-Box Testing, AI/NLP Research</p>
+          </div>
+          <div class="highlight-item">
+            <h4>🚀 Career Goal</h4>
+            <p>To grow as a Software Engineer &amp; SQA Specialist delivering resilient, high-impact digital products.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- F04: Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Technical Skills</span>
+        <h2 class="section-title">Tools &amp; Technologies I Work With</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-category reveal">
+          <h3>Frontend &amp; Mobile</h3>
+          <div class="skill-item">
+            <div class="skill-info"><span>Flutter &amp; Dart</span><span>88%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="88%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>React / Vite / Tailwind CSS</span><span>85%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>HTML5, CSS3 &amp; JavaScript (ES6+)</span><span>90%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="90%"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <h3>Backend &amp; Databases</h3>
+          <div class="skill-item">
+            <div class="skill-info"><span>Django &amp; Django REST Framework</span><span>86%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="86%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Python</span><span>88%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="88%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>MS SQL Server &amp; Firebase</span><span>80%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="80%"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <h3>SQA &amp; Dev Tools</h3>
+          <div class="skill-item">
+            <div class="skill-info"><span>Manual, Exploratory &amp; Smoke Testing</span><span>92%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="92%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Jira Bug Reporting &amp; Black-Box QA</span><span>87%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="87%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Git, GitHub &amp; Google Colab</span><span>85%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-width="85%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- F05: Education & Experience Section -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Background</span>
+        <h2 class="section-title">Education, Experience &amp; Training</h2>
+      </div>
+
+      <div class="timeline-grid">
+        <div class="timeline-col reveal">
+          <h3 class="timeline-heading">Academic Qualifications</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-date">2022 – Present</span>
+              <h4>B.Sc. in Computer Science &amp; Engineering</h4>
+              <p class="timeline-org">International Islamic University Chittagong (IIUC)</p>
+              <p>Coursework in Algorithms, OS, Computer Networks, Data Mining, Neural Networks, Computer Security &amp; Web Engineering. Completed thesis proposal defense on Bangla Fake News Detection with AI.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-col reveal">
+          <h3 class="timeline-heading">Experience &amp; Training</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-date">2026</span>
+              <h4>Software Quality Assurance (SQA) Trainee &amp; Tester</h4>
+              <p class="timeline-org">Ostad SQA Program &amp; Live Project Testing</p>
+              <p>Completed hands-on training in manual testing, exploratory testing, black-box testing, smoke testing, and structured bug reporting using Jira on live Angular &amp; C# web applications.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">Ongoing</span>
+              <h4>Full-Stack Developer &amp; Private Tutor</h4>
+              <p class="timeline-org">Freelance / Academic Mentoring</p>
+              <p>Building web and Android applications for local organizations while mentoring students five evenings a week.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- F06: Projects Showcase -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+        <button class="filter-btn" data-filter="sqa">SQA / Testing</button>
+        <button class="filter-btn" data-filter="ai">AI / Research</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal" data-category="fullstack sqa">
+          <div class="project-badge">Full-Stack • SQA</div>
+          <h3>TestFlow — Test Management System</h3>
+          <p>
+            A full-stack test management platform built to organize test cases, track executions, and streamline QA workflows with a migrated backend ready for cloud deployment.
+          </p>
+          <div class="tech-tags">
+            <span>Django</span><span>DRF</span><span>MS SQL Server</span><span>React</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Saiful-hoque" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="#" class="demo-link">Live Demo ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="fullstack">
+          <div class="project-badge">Web • Android</div>
+          <h3>SASKAS Club Platform &amp; APK</h3>
+          <p>
+            Web portal and Android APK managing community club activities for সামিয়ার পাড়া সমাজ কল্যাণ সংস্থা, featuring live visitor analytics, member registration, and admin controls.
+          </p>
+          <div class="tech-tags">
+            <span>Flutter</span><span>Firebase</span><span>HTML/CSS/JS</span><span>Analytics</span>
+          </div>
+          <div class="project-links">
+  <a href="https://github.com/Saiful-hoque" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+  <a href="https://blood-bank-app-d84f2.web.app/" target="_blank" rel="noopener noreferrer" class="demo-link">Live Demo ↗</a>
+</div>
+        </article>
+
+        <article class="project-card reveal" data-category="ai fullstack">
+          <div class="project-badge">AI • NLP</div>
+          <h3>Bangla Human vs. AI Text Classifier</h3>
+          <p>
+            Research study and web testing platform for detecting human-written vs. AI-generated Bangla text using the Mendeley Bangla dataset and Google Colab experiments.
+          </p>
+          <div class="tech-tags">
+            <span>Python</span><span>NLP</span><span>Google Colab</span><span>Web UI</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Saiful-hoque" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="#" class="demo-link">Live Demo ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- F07: Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Let's Work Together</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Get in Touch</h3>
+          <p>Have a project idea, QA testing requirement, or internship/job opportunity? Feel free to reach out!</p>
+
+          <div class="contact-item">
+            <strong>Email:</strong>
+            <a href="mailto:hoqusaiful705@gmail.com">hoqusaiful705@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <strong>Location:</strong>
+            <span>Chattogram, Bangladesh</span>
+          </div>
+
+          <div class="social-pills">
+            <a href="https://github.com/Saiful-hoque" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send Message</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Md Saiful Hoque</p>
+      <a href="#home" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
